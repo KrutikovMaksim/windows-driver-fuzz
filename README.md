@@ -117,5 +117,3 @@ python scripts/report/verify-guest-results.py results/guest-import
 и доказательства насыщения. WinAFL не интегрирован. Конфигурация GitLab CI
 подготовлена, но выполнение на runner не подтверждено.
 Файлы `.yaml` используют JSON-подмножество YAML и читаются стандартным `json` Python.
-#   w i n d o w s - d r i v e r - f u z z  
- 

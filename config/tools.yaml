@@ -1,0 +1,15 @@
+{
+  "paths": {
+    "cmake": "cmake",
+    "ninja": "ninja",
+    "clang": "clang",
+    "ctest": "ctest",
+    "llvm-profdata": "llvm-profdata",
+    "llvm-cov": "llvm-cov"
+  },
+  "versions": "Record actual --version output in logs; use matching Clang/LLVM tools.",
+  "optional": {
+    "WinAFL": "Requires separately adapted persistent target; not enabled",
+    "kernel_coverage": "Requires independent backend; not supplied"
+  }
+}

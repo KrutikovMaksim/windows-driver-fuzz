@@ -1,0 +1,61 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "regular",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/regular",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_C_COMPILER": "clang",
+        "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreadedDLL",
+        "CMAKE_C_STANDARD_LIBRARIES": "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -loldnames -lmsvcrt",
+        "ENABLE_COVERAGE": false,
+        "ENABLE_ASAN": false,
+        "ENABLE_FUZZER": false
+      }
+    },
+    {
+      "name": "coverage",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/coverage",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_C_COMPILER": "clang",
+        "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreadedDLL",
+        "CMAKE_C_STANDARD_LIBRARIES": "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -loldnames -lmsvcrt",
+        "ENABLE_COVERAGE": true,
+        "ENABLE_ASAN": false,
+        "ENABLE_FUZZER": true
+      }
+    },
+    {
+      "name": "asan-coverage",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/asan-coverage",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_C_COMPILER": "clang",
+        "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreadedDLL",
+        "CMAKE_C_STANDARD_LIBRARIES": "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -loldnames -lmsvcrt",
+        "ENABLE_COVERAGE": true,
+        "ENABLE_ASAN": true,
+        "ENABLE_FUZZER": true
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "regular",
+      "configurePreset": "regular"
+    },
+    {
+      "name": "coverage",
+      "configurePreset": "coverage"
+    },
+    {
+      "name": "asan-coverage",
+      "configurePreset": "asan-coverage"
+    }
+  ]
+}

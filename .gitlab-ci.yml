@@ -1,0 +1,11 @@
+stages: [test]
+user_mode_smoke:
+  stage: test
+  tags: [windows, llvm]
+  script:
+    - powershell -NoProfile -File scripts/run/run-all.ps1 -Seconds 30
+  artifacts:
+    when: always
+    paths: [results/]
+    expire_in: 30 days
+# Kernel tests run manually inside a checkpointed VM, never on a shared runner.

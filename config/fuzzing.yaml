@@ -1,0 +1,8 @@
+{
+  "seconds": 60,
+  "seed": 1337,
+  "max_input": 4100,
+  "input_timeout": 5,
+  "saturation_window_seconds": 7200,
+  "note": "Smoke duration only; saturation must be measured separately."
+}

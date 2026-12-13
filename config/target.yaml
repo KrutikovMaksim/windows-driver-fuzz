@@ -1,0 +1,15 @@
+{
+  "name": "FuzzTemplate",
+  "device": "\\\\.\\FuzzTemplate",
+  "service": "FuzzTemplate",
+  "ioctl": "0x0022e000",
+  "transfer": "METHOD_BUFFERED",
+  "access": "READ|WRITE",
+  "max_input": 4100,
+  "driver": "build/driver/FuzzTemplate.sys",
+  "scope": [
+    "protocol_parse",
+    "IRP_MJ_DEVICE_CONTROL"
+  ],
+  "kernel_coverage_backend": null
+}

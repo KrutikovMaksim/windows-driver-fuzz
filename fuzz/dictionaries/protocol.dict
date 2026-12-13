@@ -1,0 +1,5 @@
+version="\x01"
+sum="\x01\x00"
+xor="\x01\x01"
+empty="\x00\x00"
+maxlen="\x00\x10"
